@@ -1,4 +1,4 @@
-# Hotoe CLI <a href="https://github.com/hotoe/main"><img src="assets/logo/pwt.png" alt="logo" height="32"></a>
+# Hotoe CLI <a href="https://github.com/hotoe/main"><img src="https://raw.githubusercontent.com/hotoe/Main/main/assets/logo/pwt.png" alt="logo" height="32"></a>
 
 Command-line tool for running and packaging Hotoe apps.
 
